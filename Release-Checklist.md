@@ -1,0 +1,9 @@
+# Release checklist
+
+Carry out the following checks on Windows, OSX and Linux.
+
+1. Check `displays > send to XXX`
+2. Open all example projects
+3. Create new project, add example sketches folder, add sketch, test all input link types
+4. Repeat 3. but with controller plugged in, test controller (both abs and rel if possible)
+5. Save a project and re-open
