@@ -14,3 +14,4 @@ General tasks:
 1. Create changelog
 2. Check readme
 3. Check docs
+4. Fix Github security alerts
