@@ -15,3 +15,5 @@ General tasks:
 2. Check readme
 3. Check docs
 4. Fix Github security alerts
+
+**UPDATE VERSION NUMBER in PACKAGE.JSON**
